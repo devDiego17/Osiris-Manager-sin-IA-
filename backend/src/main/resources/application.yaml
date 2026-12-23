@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  application:
+    name: backend
+  datasource:
+   url: jdbc:postgresql://localhost:5432/osiris_manager
+   username: postgres
+   password: 1507
